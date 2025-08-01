@@ -1,0 +1,33 @@
+{
+  "orders": [
+    {
+      "namaPelanggan": "BUFDI",
+      "ulp": "SINGOSARI",
+      "alamat": "BUJ",
+      "pbPd": "PD",
+      "tarifDayaLama": "",
+      "tarifDayaBaru": "B2T/6600VA",
+      "idPelanggan": "2347843234",
+      "noAgenda": "2347874323447",
+      "tglBayar": "2025-08-01",
+      "kebutuhanKwh": "KWH MTR 3P PASCA",
+      "kebutuhanMcb": "MCB 3 X 20 A",
+      "kebutuhanBoxApp": "BOX APP OAKAST TYPE 5",
+      "kebutuhanKabel": "KABEL 2 X 10 MM",
+      "jumlahKabel": "3",
+      "segel": "DARI ULP",
+      "cover": "COVER",
+      "amrModem": "Tidak",
+      "conpresQty16_35": "",
+      "conpresQty16_35_2": "CP16-35",
+      "conpresQty35_70": "",
+      "conpresQty35_70_2": "CP35-70",
+      "cetakPk": "Sudah",
+      "keterangan": "-",
+      "status": "Selesai",
+      "fotoPk": "Tidak ada foto",
+      "id": 1,
+      "createdAt": "2025-08-01T02:04:37.640Z"
+    }
+  ]
+}
